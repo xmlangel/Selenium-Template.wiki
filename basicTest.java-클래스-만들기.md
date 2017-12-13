@@ -43,3 +43,5 @@ public class BasicTest {
 
 }
 ````
+
+mvn clean install 을 수행하면 필요 파일들을 다운로드 받아준다.
